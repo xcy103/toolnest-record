@@ -732,6 +732,13 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## ISO Week Date Boundaries (Nov 27)
+
+- Completed (`6dbe0cb`). The calculator returns the week of `9999-12-31` and pads early years in copied week identifiers.
+- All 259 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
