@@ -739,6 +739,15 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## CSV Source Lines and Numeric Inference (Nov 30–Dec 2)
+
+- Nov 30 (`f4a1985`). Report the source line for CSV-to-JSON column-count errors.
+- Dec 1 (`bc05743`). Use the same source line information in the CSV table viewer.
+- Dec 2 (`6a24e6a`). Preserve nonzero CSV numbers as strings when conversion would round them to zero.
+- All 262 tests, lint and production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
