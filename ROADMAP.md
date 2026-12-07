@@ -748,6 +748,14 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Image Export Maintenance (Dec 3–4)
+
+- Dec 3 (`96bc751`). Keep linked resize dimensions within the supported side and pixel limits.
+- Dec 4 (`c6046b7`). Preserve dot-prefixed source names in generated image downloads.
+- All 264 tests, lint and production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
