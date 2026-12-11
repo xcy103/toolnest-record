@@ -756,6 +756,16 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Numeric Boundary Maintenance (Dec 7–10)
+
+- Dec 7 (`908a76f`). Preserve tiny nonzero px/rem results in the output.
+- Dec 8 (`0eb515c`). Reject px/rem input and conversion underflow instead of returning a false zero.
+- Dec 9 (`8e4a15e`). Avoid intermediate overflow in temperature conversion.
+- Dec 10 (`3ea7250`). Avoid intermediate overflow and underflow in metric and imperial BMI calculations.
+- All 268 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
