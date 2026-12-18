@@ -766,6 +766,17 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Text Sorting and Find and Replace (Dec 11, 14–16)
+
+- Dec 11 (`56db832`). Sort numeric lines consistently when labels are mixed in.
+- Dec 14 (`b1612d0`). Reuse one collator per sort.
+- Dec 15 (`df76c78`). Share matches between the replacement count and preview.
+- Dec 16 (`1b7ce4b`). Support Unicode case pairs in literal searches.
+- The December 16 record review excluded weekends and avoided counting the December 7–10 changes twice. The four maintenance commits above were made on December 17.
+- All 271 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
