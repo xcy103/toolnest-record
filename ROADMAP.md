@@ -777,6 +777,14 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Text Tool Maintenance (Dec 17–18)
+
+- Dec 17 (`a212ca9`). Preserve exact ordering for long decimal integer IDs.
+- Dec 18 (`9a1d177`). Limit preview highlights to the first 1,000 matches while replacing every match.
+- All 273 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
