@@ -785,6 +785,14 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Word Counter Maintenance (Dec 21–22)
+
+- Dec 21 (`5a30a57`). Count grapheme clusters in both character totals.
+- Dec 22 (`b524986`). Keep combining marks and internal apostrophes within words when estimating reading time.
+- All 275 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
