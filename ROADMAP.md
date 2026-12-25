@@ -793,6 +793,14 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Case Converter Maintenance (Dec 23–24)
+
+- Dec 23 (`e402040`). Preserve combining marks and capitalize supplementary Unicode letters in naming styles.
+- Dec 24 (`4a2f653`). Recognize sentence boundaries around quotes, brackets and Chinese punctuation.
+- All 277 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
