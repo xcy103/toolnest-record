@@ -801,6 +801,14 @@ October 31–November 1 weekend rest days.
 
 ---
 
+## Text Formatting and Counting (Dec 25 and 28)
+
+- Dec 25 (`77dc57d`). Capitalize single-quoted titles while preserving internal apostrophes.
+- Dec 28 (`29ac411`). Count mixed line endings and Unicode paragraph separators.
+- All 279 tests, lint and the production build passed.
+
+---
+
 ## Tool Backlog (pick from here)
 
 Built ones are struck through; the rest are still fair game.
